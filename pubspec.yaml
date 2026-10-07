@@ -45,6 +45,7 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  mocktail: ^1.0.5
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -87,3 +88,29 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+flavorizr:
+  app:
+    android:
+      flavorDimensions: "env"
+  flavors:
+    dev:
+      app:
+        name: "Flexi Dev"
+      android:
+        applicationId: "io.github.mustafa.flexi.dev"
+      ios:
+        bundleId: "io.github.mustafa.flexi.dev"
+    staging:
+      app:
+        name: "Flexi Staging"
+      android:
+        applicationId: "io.github.mustafa.flexi.staging"
+      ios:
+        bundleId: "io.github.mustafa.flexi.staging"
+    prod:
+      app:
+        name: "Flexi"
+      android:
+        applicationId: "io.github.mustafa.flexi"
+      ios:
+        bundleId: "io.github.mustafa.flexi"
